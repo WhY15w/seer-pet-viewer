@@ -1,6 +1,6 @@
 {
   "version": "20261231190350",
-  "updatedAt": "2026-12-31T11:52:37.011Z",
+  "updatedAt": "2027-01-01T12:05:23.282Z",
   "sharedBundles": [
     {
       "name": "petanimpackage_share_assets_flashtools_resources_materials_generated",
@@ -37504,14 +37504,16 @@
       "kind": "swf",
       "name": "ppets_4981",
       "path": "3728c33ad4eb77e25fdef96a5a3a04cf",
-      "fileSize": 10235878
+      "fileSize": 10235878,
+      "mirrored": true
     },
     {
       "id": 4982,
       "kind": "swf",
       "name": "ppets_4982",
       "path": "09e2bb2bdb947c93762bae9ef1ecb2e7",
-      "fileSize": 42028978
+      "fileSize": 42028978,
+      "mirrored": true
     },
     {
       "id": 4983,
@@ -44947,14 +44949,16 @@
       "kind": "spine",
       "name": "pskilltimeline_spines_1400901",
       "path": "5d175cadba40e4c10e195be0fc1610bd",
-      "fileSize": 9824772
+      "fileSize": 9824772,
+      "mirrored": true
     },
     {
       "id": 1400902,
       "kind": "swf",
       "name": "ppets_1400902",
       "path": "9ff3801e763decc08704f4b16b945f43",
-      "fileSize": 16709026
+      "fileSize": 16709026,
+      "mirrored": true
     },
     {
       "id": 1900184,
